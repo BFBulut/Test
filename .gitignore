@@ -1,0 +1,5 @@
+# .NET Core
+.dotnet/
+dotnet-install.sh
+/backend/bin
+/backend/obj
